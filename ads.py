@@ -27,9 +27,9 @@ from aiohttp import ClientSession
 import aiohttp
 
 # ==================== CONFIGURATION ====================
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
-ADMIN_ID = 123456789  # Replace with your Telegram ID
-SHORTLINK_API = "PUT_HERE"  # Your Shortlink API key
+BOT_TOKEN = "8746842262:AAFvCrbbGShj2dKL4lpbj_827k4XqQsjVh4"
+ADMIN_ID = "8502686983"  # Replace with your Telegram ID
+SHORTLINK_API = "53cd626625f31ce20cd3a2ea78a5d53cfc5a6559"  # Your Shortlink API key
 
 CHANNELS = [
     ("NeroxaUpdate", "https://t.me/NeroxaUpdate"),
